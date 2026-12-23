@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Daniel / k1ngnes — Software Engineer, Digital Craftsman</title>
+  <desc id="desc">A dark midnight-blue technical illustration with mint and amber accents, a geometric wireframe cube and architectural grid.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111C2B"/><stop offset="1" stop-color="#080D16"/></linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C0FEE4"/><stop offset="1" stop-color="#40BFA3"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7195B0" stroke-opacity=".12"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#2B957C" stop-opacity=".24"/><stop offset="1" stop-color="#2B957C" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect width="1200" height="340" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <ellipse cx="970" cy="170" rx="290" ry="230" fill="url(#glow)"/>
+    <path d="M0 43H1200M0 297H1200" stroke="#6D88A3" stroke-opacity=".25"/>
+    <path d="M46 43H195M1005 297H1154" stroke="#65DDB9" stroke-width="2"/>
+    <g font-family="DejaVu Sans, Arial, sans-serif">
+      <text x="49" y="27" fill="#80B7A7" font-size="12" font-weight="bold" letter-spacing="2">K1NGNES / PORTFOLIO</text>
+      <text x="1151" y="27" fill="#8BA1B6" font-size="12" text-anchor="end" letter-spacing="2">ENGINEERING + CREATIVITY</text>
+      <text x="45" y="130" fill="#8CB0BC" font-size="18" letter-spacing="4">HEY, I'M</text>
+      <text x="42" y="204" fill="#E9F5F5" font-size="79" font-weight="bold" letter-spacing="-2">Daniel<tspan fill="#7EEDCE">.</tspan></text>
+      <text x="48" y="249" fill="#B5C9D4" font-size="25">Software Engineer <tspan fill="#65DDB9">/</tspan> Digital Craftsman</text>
+      <text x="49" y="320" fill="#8BA1B6" font-size="12" letter-spacing="1.5">WEB DEVELOPMENT  ·  DESKTOP APPLICATIONS  ·  GAME DEVELOPMENT</text>
+    </g>
+    <g transform="translate(945 170)">
+      <circle r="124" fill="none" stroke="#6D88A3" stroke-opacity=".22"/>
+      <circle r="102" fill="none" stroke="#6D88A3" stroke-opacity=".3" stroke-dasharray="4 9"/>
+      <path d="M-148 0H148M0-126V126" stroke="#6D88A3" stroke-width="1" stroke-opacity=".34"/>
+      <path d="M-108-45L0-108 108-45 108 45 0 108-108 45Z" fill="#17283B" fill-opacity=".72" stroke="#548678" stroke-width="1.5"/>
+      <path d="M0-108L108-45 0 18-108-45Z" fill="#244F4B" fill-opacity=".88" stroke="#8BF1D1" stroke-width="2"/>
+      <path d="M-108-45L0 18 0 108-108 45Z" fill="#12302F" stroke="#65DDB9" stroke-width="2"/>
+      <path d="M0 18L108-45 108 45 0 108Z" fill="#192B3B" stroke="#65DDB9" stroke-width="2"/>
+      <path d="M-55-45L0-76 55-45 0-13Z" fill="none" stroke="#A7F5D9" stroke-width="2"/>
+      <path d="M-54-14L-28 33-54 50M-26 1L0 47M54-14L28 33 54 50M76-27L76 30 24 61" fill="none" stroke="url(#mint)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-124-75L-164-101H-198M124 75L164 101H198" fill="none" stroke="#E7B776" stroke-width="1.5"/>
+      <circle cx="-198" cy="-101" r="3" fill="#E7B776"/><circle cx="198" cy="101" r="3" fill="#E7B776"/>
+      <path d="M-124 75L-159 96M124-75L159-96" stroke="#65DDB9" stroke-width="2"/>
+      <circle cx="0" cy="-124" r="4" fill="#65DDB9"/><circle cx="0" cy="124" r="4" fill="#65DDB9"/>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="338.5" rx="20" fill="none" stroke="#42635E" stroke-width="1.5"/>
+</svg>

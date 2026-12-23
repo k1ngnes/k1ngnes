@@ -1,31 +1,93 @@
-# 👋Hello everybody, it's me, kingnes!
-**`Digital Craftsman`**
+<div align="center">
+  <img src="./assets/banner.svg" alt="Daniel (k1ngnes) — Software Engineer / Digital Craftsman" width="100%">
+</div>
 
-I'm a software engineer who graduated from Saint Petersburg State University of Telecommunications. I mostly do frontend development but also tried fullstack, building desktop apps and even tried to make games! I also have a YouTube channel [kingnes](https://www.youtube.com/@k1ngnes).
+## About me
 
-My main tech stack is React, Typescript and Tailwind. I really like frontend development, being able to make graphic user interface and connect it with a server is fantastic.
-***
-## 💻Some of my projects
+I'm Daniel, a software engineering graduate from Saint Petersburg State University of Telecommunications. I enjoy building applications from scratch, designing interfaces, and connecting them with the systems behind them.
+
+My background is in web development, and my interests extend to desktop applications, systems programming and gameplay programming. I currently work as a system administrator while developing personal projects and pursuing a career in software development.
+
+## Tech stack
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-121D2C?style=flat-square&logo=typescript&logoColor=78B5FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-121D2C?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![C++](https://img.shields.io/badge/C%2B%2B-121D2C?style=flat-square&logo=cplusplus&logoColor=78B5FF)
+![C#](https://img.shields.io/badge/C%23-121D2C?style=flat-square&logoColor=CFB2FF)
+![Go](https://img.shields.io/badge/Go-121D2C?style=flat-square&logo=go&logoColor=70D9EF)
+![Python](https://img.shields.io/badge/Python-121D2C?style=flat-square&logo=python&logoColor=F7D77B)
+
+**Frameworks & libraries**
+
+![React](https://img.shields.io/badge/React-121D2C?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-121D2C?style=flat-square&logo=angular&logoColor=FF8BA7)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-121D2C?style=flat-square&logo=redux&logoColor=C3A1FF)
+![Node.js](https://img.shields.io/badge/Node.js-121D2C?style=flat-square&logo=nodedotjs&logoColor=86D9A2)
+![Electron](https://img.shields.io/badge/Electron-121D2C?style=flat-square&logo=electron&logoColor=9FEAF9)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-121D2C?style=flat-square&logo=tailwindcss&logoColor=7ADDF3)
+![SCSS](https://img.shields.io/badge/SCSS-121D2C?style=flat-square&logo=sass&logoColor=F3A9D2)
+
+**Tools & environments**
+
+![Git](https://img.shields.io/badge/Git-121D2C?style=flat-square&logo=git&logoColor=FF9B80)
+![Docker](https://img.shields.io/badge/Docker-121D2C?style=flat-square&logo=docker&logoColor=7FBAFF)
+![Linux](https://img.shields.io/badge/Linux-121D2C?style=flat-square&logo=linux&logoColor=F7D77B)
+![Unity](https://img.shields.io/badge/Unity-121D2C?style=flat-square&logo=unity&logoColor=FFFFFF)
+
+## Featured projects
+
 <table>
   <tr>
+    <td width="106" align="center"><a href="https://github.com/k1ngnes/petraterra"><img src="./assets/petraterra.svg" width="80" alt=""></a></td>
     <td>
-      <a href="https://github.com/k1ngnes/gazprom-test">gazprom-test</a>
-      <p>The main goal was to make a server which reads a long CSV file and then sends it to the client. On the client side this CSV file renders as a table with pagination. It was made with React and NodeJS, put together in Docker Compose</p>
-      <img src="gazprom-test.png" style="width: 800px;"/>
+      <strong><a href="https://github.com/k1ngnes/petraterra">Petraterra</a></strong> · Commercial project<br>
+      A commercial landing page with client-side navigation and an interactive Yandex Maps integration. Part of the original project source is available here.<br>
+      <sub>React · TypeScript · React Router · SCSS · Yandex Maps API</sub>
     </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/k1ngnes/easy-poe2-trade"><img src="./assets/trade.svg" width="80" alt=""></a></td>
     <td>
-      <a href="https://github.com/k1ngnes/gazprom-test">artsofte-test</a>
-      <p>In this project I did a list of companies with Google's material paginator. List of companies is coming from a fake API dummy. You can also sort these companies and filter them, there is an individual company information page too! Everything is done with Angular and Typesript, SCSS for styling.</p>
-      <img src="logo.png" style="width: 400px;"/>
+      <strong><a href="https://github.com/k1ngnes/easy-poe2-trade">Easy PoE2 Trade</a></strong> · Unfinished personal prototype<br>
+      An experimental desktop companion for Path of Exile 2, exploring in-game overlays, global hotkeys and game API integration.<br>
+      <sub>Electron · TypeScript · Redux Toolkit</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/k1ngnes/gazprom-test"><img src="./assets/csv.svg" width="80" alt=""></a></td>
+    <td>
+      <strong><a href="https://github.com/k1ngnes/gazprom-test">CSV Data Explorer</a></strong> · Full-stack test assignment<br>
+      An application that processes large CSV files in chunks and displays the data with server-side pagination, running the client and server in separate Docker containers.<br>
+      <sub>React · Node.js · TypeScript · Docker Compose</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/k1ngnes/artsofte-test"><img src="./assets/directory.svg" width="80" alt=""></a></td>
+    <td>
+      <strong><a href="https://github.com/k1ngnes/artsofte-test">Company Directory</a></strong> · Frontend test assignment<br>
+      A company directory with paginated listings, search, filters, sorting and individual company information pages.<br>
+      <sub>Angular · TypeScript · Signals · SCSS</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/k1ngnes/GamejamStartGame"><img src="./assets/firefighter.svg" width="80" alt=""></a></td>
+    <td>
+      <strong><a href="https://github.com/k1ngnes/GamejamStartGame">Firefighter Game Prototype</a></strong> · Game jam project<br>
+      A 2D game created with Unity. I implemented most of the gameplay, including firefighting mechanics, object-based pixelated water and sprite and animation integration.<br>
+      <sub>Unity · C# · Gameplay programming</sub>
     </td>
   </tr>
 </table>
 
-***
-## My hobbies outside of software development:
-  - Computer games
-  - Video editing
-  - Learning new languages
-  
+## What I'm exploring
 
+- C++ and gameplay programming
+- Cross-platform desktop applications
+- Linux and systems programming
+- Rust
 
+## Beyond the code
+
+I'm passionate about video games, video editing and creating long-form video essays. I love exploring the intersection of software engineering, creativity and game development.
