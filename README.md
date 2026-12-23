@@ -66,7 +66,7 @@ My background is in web development, and my interests extend to desktop applicat
   <tr>
     <td align="center"><a href="https://github.com/k1ngnes/GamejamStartGame"><img src="./assets/firefighter.svg" width="80" alt=""></a></td>
     <td>
-      <strong><a href="https://github.com/k1ngnes/GamejamStartGame">BURNT</a></strong> · Game jam project<br>
+      <strong><a href="https://github.com/k1ngnes/burnt">BURNT</a></strong> · Game jam project<br>
       A 2D pixel-art firefighting game made during a 2024 game jam. I implemented most gameplay mechanics, including physics-driven water, fire interactions and sprite/animation integration.<br>
       <sub>Unity · C# · Gameplay programming</sub>
     </td>
