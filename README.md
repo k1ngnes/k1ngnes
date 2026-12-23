@@ -23,7 +23,7 @@ My background is in web development, and my interests extend to desktop applicat
 
 ![React](https://img.shields.io/badge/React-121D2C?style=flat-square&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-121D2C?style=flat-square&logo=angular&logoColor=FF8BA7)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-121D2C?style=flat-square&logo=redux&logoColor=C3A1FF)
+![Redux](https://img.shields.io/badge/Redux-121D2C?style=flat-square&logo=redux&logoColor=C3A1FF)
 ![Node.js](https://img.shields.io/badge/Node.js-121D2C?style=flat-square&logo=nodedotjs&logoColor=86D9A2)
 ![Electron](https://img.shields.io/badge/Electron-121D2C?style=flat-square&logo=electron&logoColor=9FEAF9)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-121D2C?style=flat-square&logo=tailwindcss&logoColor=7ADDF3)
@@ -43,40 +43,40 @@ My background is in web development, and my interests extend to desktop applicat
     <td width="106" align="center"><a href="https://github.com/k1ngnes/petraterra"><img src="./assets/petraterra.svg" width="80" alt=""></a></td>
     <td>
       <strong><a href="https://github.com/k1ngnes/petraterra">Petraterra</a></strong> · Commercial project<br>
-      A commercial landing page with client-side navigation and an interactive Yandex Maps integration. Part of the original project source is available here.<br>
+      A commercial frontend with a product catalog, interactive facility maps and synchronized facility selection. Partial original source.<br>
       <sub>React · TypeScript · React Router · SCSS · Yandex Maps API</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/k1ngnes/easy-poe2-trade"><img src="./assets/trade.svg" width="80" alt=""></a></td>
-    <td>
-      <strong><a href="https://github.com/k1ngnes/easy-poe2-trade">Easy PoE2 Trade</a></strong> · Unfinished personal prototype<br>
-      An experimental desktop companion for Path of Exile 2, exploring in-game overlays, global hotkeys and game API integration.<br>
-      <sub>Electron · TypeScript · Redux Toolkit</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/k1ngnes/gazprom-test"><img src="./assets/csv.svg" width="80" alt=""></a></td>
-    <td>
-      <strong><a href="https://github.com/k1ngnes/gazprom-test">CSV Data Explorer</a></strong> · Full-stack test assignment<br>
-      An application that processes large CSV files in chunks and displays the data with server-side pagination, running the client and server in separate Docker containers.<br>
-      <sub>React · Node.js · TypeScript · Docker Compose</sub>
     </td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/k1ngnes/artsofte-test"><img src="./assets/directory.svg" width="80" alt=""></a></td>
     <td>
       <strong><a href="https://github.com/k1ngnes/artsofte-test">Company Directory</a></strong> · Frontend test assignment<br>
-      A company directory with paginated listings, search, filters, sorting and individual company information pages.<br>
-      <sub>Angular · TypeScript · Signals · SCSS</sub>
+      A company directory with API-driven pagination, search, filtering, sorting and individual detail pages.<br>
+      <sub>Angular · TypeScript · Signals · Angular Material · RxJS</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/k1ngnes/gazprom-test"><img src="./assets/csv.svg" width="80" alt=""></a></td>
+    <td>
+      <strong><a href="https://github.com/k1ngnes/gazprom-test">CSV Data Explorer</a></strong> · Full-stack test assignment<br>
+      A full-stack application that converts CSV data to JSON, serves it through an Express API and displays a paginated table in the browser. Client and server are configured with Docker Compose.<br>
+      <sub>React · TypeScript · Node.js · Express · Redux · Docker Compose</sub>
     </td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/k1ngnes/GamejamStartGame"><img src="./assets/firefighter.svg" width="80" alt=""></a></td>
     <td>
-      <strong><a href="https://github.com/k1ngnes/GamejamStartGame">Firefighter Game Prototype</a></strong> · Game jam project<br>
-      A 2D game created with Unity. I implemented most of the gameplay, including firefighting mechanics, object-based pixelated water and sprite and animation integration.<br>
+      <strong><a href="https://github.com/k1ngnes/GamejamStartGame">BURNT</a></strong> · Game jam project<br>
+      A 2D pixel-art firefighting game made during a 2024 game jam. I implemented most gameplay mechanics, including physics-driven water, fire interactions and sprite/animation integration.<br>
       <sub>Unity · C# · Gameplay programming</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/k1ngnes/easy-poe2-trade"><img src="./assets/trade.svg" width="80" alt=""></a></td>
+    <td>
+      <strong><a href="https://github.com/k1ngnes/easy-poe2-trade">Easy PoE2 Trade</a></strong> · Unfinished personal prototype<br>
+      An early Electron desktop scaffold for a proposed Path of Exile 2 trade companion. The preserved code demonstrates window setup and IPC; trade functionality was planned.<br>
+      <sub>Electron · React · TypeScript · Vite</sub>
     </td>
   </tr>
 </table>
